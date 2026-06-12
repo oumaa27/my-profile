@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to my profile. Explore my portfolio, projects, skills, and get in touch.">
+    <title>Welcome to My Profile | Creative Developer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-dot"></span>Fedi.
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" id="nav-home">Home</a>
+                <a href="#about" class="nav-link" id="nav-about">About</a>
+                <a href="#skills" class="nav-link" id="nav-skills">Skills</a>
+                <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+                <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Open Menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="section-container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-badge">Available for Projects</span>
+                    <h1 class="hero-title">
+                        Welcome to my <span class="gradient-text">profile</span>
+                    </h1>
+                    <p class="hero-description">
+                        I craft visually stunning, highly interactive, and pixel-perfect web experiences. Welcome to my digital workspace where design meets functionality.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Work</span>
+                            <i class="fa-solid fa-arrow-right-long"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="avatar-wrapper">
+                        <div class="glow-ring"></div>
+                        <img src="avatar.png" alt="Profile Avatar" class="profile-avatar">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="section-container">
+                <span class="section-subtitle">Biography</span>
+                <h2 class="section-title">About Me</h2>
+                
+                <div class="about-grid">
+                    <div class="about-card glass">
+                        <div class="card-icon"><i class="fa-solid fa-user-ninja"></i></div>
+                        <h3>Who I Am</h3>
+                        <p>I'm a full-stack developer obsessed with code quality and modern aesthetics. I bridge the gap between complex backend systems and beautiful, intuitive frontend interfaces.</p>
+                    </div>
+
+                    <div class="about-card glass">
+                        <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h3>My Philosophy</h3>
+                        <p>I believe that every digital product should be an experience. From micro-interactions to loading performance, details make all the difference in user delight.</p>
+                    </div>
+                </div>
+
+                <div class="stats-container glass">
+                    <div class="stat-item">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Finished Projects</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="section-container">
+                <span class="section-subtitle">Expertise</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                
+                <div class="skills-grid">
+                    <div class="skills-category glass">
+                        <h3><i class="fa-solid fa-laptop-code"></i> Frontend Development</h3>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">HTML5 / Semantic Web</span> <span class="skill-bar" style="--width: 95%;"></span></li>
+                            <li><span class="skill-name">CSS3 / SASS / Flex & Grid</span> <span class="skill-bar" style="--width: 90%;"></span></li>
+                            <li><span class="skill-name">JavaScript (ES6+)</span> <span class="skill-bar" style="--width: 85%;"></span></li>
+                            <li><span class="skill-name">React / Vue.js</span> <span class="skill-bar" style="--width: 80%;"></span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-category glass">
+                        <h3><i class="fa-solid fa-server"></i> Backend & Design</h3>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Node.js / Express</span> <span class="skill-bar" style="--width: 75%;"></span></li>
+                            <li><span class="skill-name">SQL & NoSQL Databases</span> <span class="skill-bar" style="--width: 70%;"></span></li>
+                            <li><span class="skill-name">RESTful APIs / GraphQL</span> <span class="skill-bar" style="--width: 80%;"></span></li>
+                            <li><span class="skill-name">UI/UX Design (Figma)</span> <span class="skill-bar" style="--width: 85%;"></span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="section-container">
+                <span class="section-subtitle">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                            <div class="project-placeholder p1-bg">
+                                <i class="fa-solid fa-cube"></i>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Web App</span>
+                            <h3>Aether Dashboard</h3>
+                            <p>A sleek, dark-themed SaaS analytical platform designed with rich data visualization tools and real-time server telemetry panels.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                            <div class="project-placeholder p2-bg">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">E-Commerce</span>
+                            <h3>Solaris Shop</h3>
+                            <p>Next-gen checkout platform featuring smooth micro-animations, fast product filtering, and multiple localized payment integrations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                            <div class="project-placeholder p3-bg">
+                                <i class="fa-solid fa-network-wired"></i>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">API Tool</span>
+                            <h3>Vortex Core</h3>
+                            <p>Lightweight event-driven API gateway providing scalable request routing, custom middleware support, and latency analytics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-container">
+                <span class="section-subtitle">Reach Out</span>
+                <h2 class="section-title">Let's Connect</h2>
+                
+                <div class="contact-grid">
+                    <div class="contact-info glass">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out if you have any exciting project ideas, job opportunities, or just want to chat about tech!</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span>Email Me</span>
+                                    <a href="mailto:ob24220289@myu.universitecentrale.tn">ob24220289@myu.universitecentrale.tn</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span>Location</span>
+                                    <p>Tunis, Tunisia</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" " autocomplete="name">
+                            <label for="name">Your Name</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" " autocomplete="email">
+                            <label for="email">Your Email</label>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" required placeholder=" " rows="5"></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Fedi. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#home">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
